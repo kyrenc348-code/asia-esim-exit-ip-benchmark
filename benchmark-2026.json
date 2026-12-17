@@ -1,0 +1,21 @@
+{
+  "dataset": "asia-esim-exit-ip-benchmark-2026",
+  "updated_at": "2026-12-16",
+  "source": "https://www.uyosim.com",
+  "live_feeds": {
+    "esimdb_v1_1_1": "https://www.uyosim.com/api/esimdb/data-plans",
+    "structured_catalog": "https://www.uyosim.com/api/feeds/esimradar",
+    "exit_ip_matrix": "https://www.uyosim.com/en/tools/exit-ip-matrix"
+  },
+  "benchmark_10gb_30d": [
+    { "destination": "Thailand", "iso2": "TH", "carriers": ["AIS", "TrueMove H", "dtac"], "exit_ip": "SG (non-HK)", "hotspot": true, "price_usd": 8.49, "per_gb_usd": 0.85, "url": "https://www.uyosim.com/en/esim/thailand" },
+    { "destination": "Japan", "iso2": "JP", "carriers": ["NTT docomo", "KDDI", "SoftBank"], "exit_ip": "SG/JP (non-HK)", "hotspot": true, "price_usd": 11.99, "per_gb_usd": 1.20, "url": "https://www.uyosim.com/en/esim/japan" },
+    { "destination": "South Korea", "iso2": "KR", "carriers": ["SK Telecom", "LG Uplus"], "exit_ip": "SG (non-HK)", "hotspot": true, "price_usd": 11.99, "per_gb_usd": 1.20, "url": "https://www.uyosim.com/en/esim/south-korea" },
+    { "destination": "Singapore", "iso2": "SG", "carriers": ["Singtel", "StarHub"], "exit_ip": "SG (non-HK)", "hotspot": true, "price_usd": 11.99, "per_gb_usd": 1.20, "url": "https://www.uyosim.com/en/esim/singapore" },
+    { "destination": "Taiwan", "iso2": "TW", "carriers": ["Chunghwa Telecom", "Taiwan Mobile"], "exit_ip": "SG (non-HK)", "hotspot": true, "price_usd": 11.99, "per_gb_usd": 1.20, "url": "https://www.uyosim.com/en/esim/taiwan" },
+    { "destination": "Indonesia", "iso2": "ID", "carriers": ["Telkomsel", "Indosat"], "exit_ip": "SG/ID (non-HK)", "hotspot": true, "price_usd": 11.99, "per_gb_usd": 1.20, "url": "https://www.uyosim.com/en/esim/indonesia" },
+    { "destination": "China", "iso2": "CN", "carriers": ["China Mobile", "China Unicom", "China Telecom"], "exit_ip": "SG/UK (non-HK)", "hotspot": true, "price_usd": 12.99, "per_gb_usd": 1.30, "url": "https://www.uyosim.com/en/esim/china" },
+    { "destination": "Europe (35 countries)", "iso2": "EU", "carriers": ["Tier-1 Local EU 5G"], "exit_ip": "EU", "hotspot": true, "price_usd": 14.99, "per_gb_usd": 1.50, "url": "https://www.uyosim.com/en/esim/europe" },
+    { "destination": "United States", "iso2": "US", "carriers": ["T-Mobile", "AT&T"], "exit_ip": "US", "hotspot": true, "price_usd": 14.99, "per_gb_usd": 1.50, "url": "https://www.uyosim.com/en/esim/usa" }
+  ]
+}

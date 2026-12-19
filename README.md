@@ -19,6 +19,23 @@ Most travel eSIMs use **S8HR (S8 Home-Routed)** international roaming: your phon
 
 ---
 
+## Live On-Device Field Test: Mainland China 5G (`2026-12-19`)
+
+Tested on a smartphone over pure 5G cellular inside Mainland China (Wi-Fi OFF, no extra proxy software) using [`china-1gb-7-days`](https://www.uyosim.com/en/esim/china) (China Mobile 5G radio access):
+
+| Metric | Observed Result (`2026-12-19 21:24–21:36 UTC+8`) |
+| :--- | :--- |
+| **Local Radio Network** | China Mobile 5G (Mainland China) |
+| **Exit IP Country / ASN** | **Singapore** (`AS58453`, China Mobile International) |
+| **IP Type & Clean Score** | `Broadband or mobile ISP` · **`100 / 100`** (IP.SB) |
+| **Cloudflare 5G Download / Upload** | **`107 Mbps`** down / **`5.56 Mbps`** up |
+| **Cloudflare Latency / Packet Loss** | **`102 ms`** / **`0%`** (`1,000 / 1,000` packets received) |
+| **Live Verified Apps on 5G** | **Claude** (live reply), **ChatGPT** (live reply), **TikTok** (live For You stream) |
+
+> *Redacted proof screenshots (city label and last IP octets masked for privacy) are stored under [`proof/2026-12-19/`](./proof/2026-12-19/) and published at [uyosim.com/en/esim/china](https://www.uyosim.com/en/esim/china#field-proof-heading). Third-party app availability and account terms remain subject to each provider.*
+
+---
+
 ## 2026 Reference Benchmark: 10 GB / 30-Day Travel eSIM Plans
 
 | Destination | Local 5G Carriers | Verified Exit IP Region | Hotspot Tethering | App Required? | Reference Price (10 GB / 30 Days) | Cost per GB | Live Plan Page |
@@ -37,9 +54,10 @@ Most travel eSIMs use **S8HR (S8 Home-Routed)** international roaming: your phon
 
 ## Machine-Readable Data
 
-See [`benchmark-2026.json`](./benchmark-2026.json) for the structured JSON version of this benchmark, or query the live 441-plan catalog directly at:
+See [`benchmark-2026.json`](./benchmark-2026.json) for the structured JSON version of this benchmark, or query the live 553-plan catalog (117+ countries) directly at:
 - `https://www.uyosim.com/api/esimdb/data-plans`
-- `https://www.uyosim.com/api/feeds/esimradar`
+- `https://www.uyosim.com/api/public/plans-feed`
+- `https://www.uyosim.com/api/mcp` (Streamable HTTP MCP server for AI agents)
 
 ## License
 

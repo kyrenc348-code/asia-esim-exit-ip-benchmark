@@ -1,7 +1,26 @@
 {
   "dataset": "asia-esim-exit-ip-benchmark-2026",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-19",
+  "active_plans_count": 553,
+  "countries_covered": 117,
   "source": "https://www.uyosim.com",
+  "field_tests": [
+    {
+      "date": "2026-12-19",
+      "location": "Mainland China",
+      "plan_slug": "china-1gb-7-days",
+      "radio": "China Mobile 5G",
+      "exit_country": "SG",
+      "exit_asn": "AS58453",
+      "ip_clean_score": 100,
+      "cloudflare_download_mbps": 107,
+      "cloudflare_upload_mbps": 5.56,
+      "cloudflare_latency_ms": 102,
+      "packet_loss_pct": 0,
+      "apps_verified_live": ["Claude", "ChatGPT", "TikTok"],
+      "evidence_url": "https://www.uyosim.com/en/esim/china#field-proof-heading"
+    }
+  ],
   "live_feeds": {
     "esimdb_v1_1_1": "https://www.uyosim.com/api/esimdb/data-plans",
     "structured_catalog": "https://www.uyosim.com/api/feeds/esimradar",
